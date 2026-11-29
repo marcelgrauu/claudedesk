@@ -310,5 +310,11 @@
   "kw": "TRAPS",
   "slug": "traps",
   "title": "Find the traps before you click \"I agree\""
+ },
+ {
+  "nn": "54",
+  "kw": "EXPLAIN",
+  "slug": "explain",
+  "title": "Snap it. Claude explains it."
  }
 ]
