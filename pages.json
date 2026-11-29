@@ -292,5 +292,11 @@
   "kw": "MADEUP",
   "slug": "madeup",
   "title": "Make Claude say \"I don't know\""
+ },
+ {
+  "nn": "52",
+  "kw": "STRANGER",
+  "slug": "stranger",
+  "title": "What a stranger thinks of you"
  }
 ]
