@@ -262,5 +262,11 @@
   "kw": "BACKUP",
   "slug": "backup",
   "title": "A backup that runs every night"
+ },
+ {
+  "nn": "47",
+  "kw": "SECRETS",
+  "slug": "secrets",
+  "title": "What Claude knows about you"
  }
 ]
