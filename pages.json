@@ -280,5 +280,17 @@
   "kw": "HONEST",
   "slug": "honest",
   "title": "Make Claude honest with you"
+ },
+ {
+  "nn": "46",
+  "kw": "FIXES",
+  "slug": "fixes",
+  "title": "3 free skills that fix Claude's annoying habits"
+ },
+ {
+  "nn": "50",
+  "kw": "MADEUP",
+  "slug": "madeup",
+  "title": "Make Claude say \"I don't know\""
  }
 ]
