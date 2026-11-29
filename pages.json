@@ -268,5 +268,11 @@
   "kw": "SECRETS",
   "slug": "secrets",
   "title": "What Claude knows about you"
+ },
+ {
+  "nn": "48",
+  "kw": "DUMBER",
+  "slug": "dumber",
+  "title": "The 3 fixes for long Claude chats"
  }
 ]
