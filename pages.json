@@ -304,5 +304,11 @@
   "kw": "ROAST",
   "slug": "roast",
   "title": "Let Claude roast you"
+ },
+ {
+  "nn": "53",
+  "kw": "TRAPS",
+  "slug": "traps",
+  "title": "Find the traps before you click \"I agree\""
  }
 ]
