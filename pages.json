@@ -334,5 +334,11 @@
   "kw": "APPS",
   "slug": "apps",
   "title": "Your own app, in three clicks"
+ },
+ {
+  "nn": "58",
+  "kw": "WRAPPED",
+  "slug": "wrapped",
+  "title": "Your year with Claude"
  }
 ]
