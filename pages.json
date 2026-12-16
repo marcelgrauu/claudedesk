@@ -358,5 +358,11 @@
   "kw": "NEW",
   "slug": "new",
   "title": "5 new things in Claude"
+ },
+ {
+  "nn": "63",
+  "kw": "WIDGET",
+  "slug": "widget",
+  "title": "Your own home screen widget"
  }
 ]
