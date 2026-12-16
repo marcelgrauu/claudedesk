@@ -364,5 +364,11 @@
   "kw": "WIDGET",
   "slug": "widget",
   "title": "Your own home screen widget"
+ },
+ {
+  "nn": "64",
+  "kw": "DECK",
+  "slug": "deck",
+  "title": "One sentence in, a deck out."
  }
 ]
