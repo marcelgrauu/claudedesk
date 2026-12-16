@@ -370,5 +370,17 @@
   "kw": "DECK",
   "slug": "deck",
   "title": "One sentence in, a deck out."
+ },
+ {
+  "nn": "65",
+  "kw": "EXPLORE",
+  "slug": "explore",
+  "title": "Make a Claude app yours"
+ },
+ {
+  "nn": "66",
+  "kw": "GAMES",
+  "slug": "games",
+  "title": "Over 300 games made with Claude"
  }
 ]
