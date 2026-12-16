@@ -340,5 +340,23 @@
   "kw": "WRAPPED",
   "slug": "wrapped",
   "title": "Your year with Claude"
+ },
+ {
+  "nn": "60",
+  "kw": "DESIGN",
+  "slug": "design",
+  "title": "Claude designs it for you"
+ },
+ {
+  "nn": "61",
+  "kw": "PLUGINS",
+  "slug": "plugins",
+  "title": "3 plugins worth adding"
+ },
+ {
+  "nn": "62",
+  "kw": "NEW",
+  "slug": "new",
+  "title": "5 new things in Claude"
  }
 ]
